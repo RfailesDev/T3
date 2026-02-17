@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CollabBoard - Ultra Agent Build</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Import Map for ES Modules without bundler -->
+    <!-- FIX: Switched to jsDelivr to fix CORS redirect issues -->
+    <script type="importmap">
+    {
+      "imports": {
+        "vue": "https://cdn.jsdelivr.net/npm/vue@3.4.19/dist/vue.esm-browser.js",
+        "vue-router": "https://cdn.jsdelivr.net/npm/vue-router@4.2.5/dist/vue-router.esm-browser.js",
+        "vue-demi": "https://cdn.jsdelivr.net/npm/vue-demi@0.14.7/lib/index.mjs",
+        "pinia": "https://cdn.jsdelivr.net/npm/pinia@2.1.7/dist/pinia.esm-browser.js",
+        "@vue/devtools-api": "https://cdn.jsdelivr.net/npm/@vue/devtools-api@6.6.1/lib/esm/index.js",
+        "konva": "https://cdn.jsdelivr.net/npm/konva@9.3.3/konva.min.js"
+      }
+    }
+    </script>
+    
+    <!-- Konva Global -->
+    <script src="https://cdn.jsdelivr.net/npm/konva@9.3.3/konva.min.js"></script>
+</head>
+<body>
+    <div id="app"></div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
